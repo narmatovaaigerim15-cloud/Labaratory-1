@@ -31,7 +31,6 @@
 // alert("Частное: " + (a / b));
 // alert("Остаток: " + (a % b));
 // alert("Степень: " + (a ** b));
-tdrtt
 
 
 
@@ -55,7 +54,7 @@ tdrtt
 // alert(str);
 
 
-//4. let str = "I am a hero!";
+// 4. let str = "I am a hero!";
 
 // alert(str.length);
 
@@ -67,8 +66,5 @@ tdrtt
 // let hidden = "*".repeat(card.length - 4) + lastFour;
 
 // alert("Номер вашей карты: " + hidden);
-
-
-
 
 
